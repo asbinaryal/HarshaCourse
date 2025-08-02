@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/StocksApp/StyleSheet.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\StyleSheet.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-83J8v10TQ6JJyYEq8oGYST7SPIFk\u002BAWgUfhcutrRU20="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"8724"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u002283J8v10TQ6JJyYEq8oGYST7SPIFk\u002BAWgUfhcutrRU20=\u0022"},{"Name":"Last-Modified","Value":"Tue, 22 Jul 2025 04:17:35 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/StocksApp/StyleSheet.fx4szm1t9e.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\StyleSheet.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"fx4szm1t9e"},{"Name":"integrity","Value":"sha256-83J8v10TQ6JJyYEq8oGYST7SPIFk\u002BAWgUfhcutrRU20="},{"Name":"label","Value":"_content/StocksApp/StyleSheet.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"8724"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u002283J8v10TQ6JJyYEq8oGYST7SPIFk\u002BAWgUfhcutrRU20=\u0022"},{"Name":"Last-Modified","Value":"Tue, 22 Jul 2025 04:17:35 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

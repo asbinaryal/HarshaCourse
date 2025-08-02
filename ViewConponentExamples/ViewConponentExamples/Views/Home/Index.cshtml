@@ -1,0 +1,40 @@
+﻿@{
+    ViewBag.Title = "Home Page";
+}
+<h1>Home</h1>
+
+@{
+    PersonGridModel personGridModel = new PersonGridModel()
+            {
+                Gridtitle = "Persons",
+                Persons = new List<Person>()
+                {
+                    new Person { PersonName = "ram Doe", JobTitle = "Software Engineer" },
+                    new Person { PersonName = "hari Smith", JobTitle = "Project Manager" },
+                    new Person { PersonName = "sita Johnson", JobTitle = "UX Designer" }
+                }
+            };
+}
+
+
+@await Component.InvokeAsync("Grid", new
+{
+grids= personGridModel
+})
+
+@{
+    PersonGridModel personGridModel1 = new PersonGridModel()
+            {
+                Gridtitle = "Persons",
+                Persons = new List<Person>()
+                {
+                    new Person { PersonName = " Doe", JobTitle = " Engineer" },
+                    new Person { PersonName = " Smith", JobTitle = " Manager" },
+                    new Person { PersonName = " Johnson", JobTitle = " Designer" }
+                }
+            };
+}
+@await Component.InvokeAsync("Grid", new
+    {
+        grids = personGridModel1
+    })

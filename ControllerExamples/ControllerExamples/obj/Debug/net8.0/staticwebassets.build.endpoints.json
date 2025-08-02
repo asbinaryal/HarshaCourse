@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "Liscence Syllabus.pdf",
+      "AssetFile": "Liscence Syllabus.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "165574"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ow7bBDhoRZi5Aclj8j/v3faVow0ODC21U39+hL8U/HY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Jun 2024 14:11:44 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ow7bBDhoRZi5Aclj8j/v3faVow0ODC21U39+hL8U/HY="
+        }
+      ]
+    },
+    {
+      "Route": "Liscence Syllabus.xlvjrk0ogm.pdf",
+      "AssetFile": "Liscence Syllabus.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "165574"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ow7bBDhoRZi5Aclj8j/v3faVow0ODC21U39+hL8U/HY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Jun 2024 14:11:44 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xlvjrk0ogm"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ow7bBDhoRZi5Aclj8j/v3faVow0ODC21U39+hL8U/HY="
+        },
+        {
+          "Name": "label",
+          "Value": "Liscence Syllabus.pdf"
+        }
+      ]
+    }
+  ]
+}

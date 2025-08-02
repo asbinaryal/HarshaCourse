@@ -1,0 +1,119 @@
+﻿@model List<CityWeather>
+@{
+    string appTitle = "ViewsExample";
+}
+@* @{
+    string appTitle = "ViewsExample";
+    Person person = new Person
+            {
+                Name = "John",
+                DateOfBirth = null, /* Convert.ToDateTime("2011-01-23") */
+                PersonGender = Gender.Male
+            };
+}
+ *@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>@appTitle </title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="~/StyleSheet.css" />
+
+</head>
+<body>
+    <div class="page-content">
+        @*  <h1>Persons</h1>
+        <h2>Hello @person.Name</h2>
+        @if (person.DateOfBirth.HasValue)
+        {
+            double age = Math.Round((DateTime.Now - person.DateOfBirth).Value.TotalDays / 365);
+            <h3>Your age is @age years.</h3>
+        }
+        else
+        {
+            <h3>Age is unknown</h3>
+        }
+
+        @switch (person.PersonGender)
+        {
+            case Gender.Male:
+                <p>jan 10 is intl mens day</p>
+                ;
+                break;
+            case Gender.Female:
+                <p>mar 8 is intl womens day</p>
+                break;
+            case Gender.Other:
+                <p>may 17 is intl day against homophobia, transphobia and biphobia</p>
+                break;
+        }
+        <div><a href="/personwithproduct">Person with product</a></div> *@
+
+        <div class=" " style=" display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;">
+            @foreach (CityWeather city in Model)
+            {
+                string bgColor = "";
+
+                if (city.CityName == "London")
+                {
+                    bgColor = "#e6f7ff"; // light blue
+                }
+                else if (city.CityName == "NYC")
+                {
+                    bgColor = "#fff3e0"; // light orange
+                }
+                else if  (city.CityName == "Paris")
+                {
+                    bgColor = "#fce4ec"; // light pink
+                }
+
+                <div class="box w-25 " style="
+    position: relative;
+    padding: 1rem;
+    width: 25%;
+    background-color: @bgColor;
+">
+
+                    <h3>@city.CityName</h3>
+                    <div>@city.DateAndTime</div>
+                   <a href="/">Details</a>
+                   @{
+                        int index = 0;
+                        int total = Model.Count;
+                    }
+
+                    @if (index != total - 1)
+                    {
+                        <div style="
+                    position: absolute;
+                    top: 10%;
+                    right: 120px;
+                    width: 1px;
+                    height: 80%;
+                    background-color: black;">
+                        </div>
+                    }
+
+
+                    <div style="
+        position: absolute;
+        top: 1rem;
+        right: 0.5rem;
+        font-weight: bold;
+        font-size: 2rem;
+        color: #333;">
+                        @city.TemperatureFarenheit &deg;F
+                    </div>
+
+                </div>
+            }
+        </div>
+    </div>
+
+</body>
+
+</html>

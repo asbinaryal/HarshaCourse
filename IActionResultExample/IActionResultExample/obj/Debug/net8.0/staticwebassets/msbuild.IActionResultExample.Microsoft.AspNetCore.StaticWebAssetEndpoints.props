@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/IActionResultExample/book.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\book.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-4a0fn6qm1dOetU1RDJDjLQMzmV6gNuN16X3Zx0B1AqM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"217405"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u00224a0fn6qm1dOetU1RDJDjLQMzmV6gNuN16X3Zx0B1AqM=\u0022"},{"Name":"Last-Modified","Value":"Fri, 13 Jun 2025 06:40:09 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/IActionResultExample/book.v0sldd9rh8.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\book.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"v0sldd9rh8"},{"Name":"integrity","Value":"sha256-4a0fn6qm1dOetU1RDJDjLQMzmV6gNuN16X3Zx0B1AqM="},{"Name":"label","Value":"_content/IActionResultExample/book.pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"217405"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u00224a0fn6qm1dOetU1RDJDjLQMzmV6gNuN16X3Zx0B1AqM=\u0022"},{"Name":"Last-Modified","Value":"Fri, 13 Jun 2025 06:40:09 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

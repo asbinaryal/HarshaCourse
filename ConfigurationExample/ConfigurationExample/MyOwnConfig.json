@@ -1,0 +1,6 @@
+{
+  "weatherapi": {
+    "ClientID": "Client Id from MyOwnConfig.json ",
+    "ClientSecret": "Client secret from MyOwnConfig.json"
+  }
+}

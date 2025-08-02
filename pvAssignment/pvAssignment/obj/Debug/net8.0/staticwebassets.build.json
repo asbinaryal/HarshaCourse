@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "Hash": "5CLIR69ixMZMDaYiyE2ALAlGUWPZdH3i1vFYxHiEgfM=",
+  "Source": "pvAssignment",
+  "BasePath": "_content/pvAssignment",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "pvAssignment\\wwwroot",
+      "Source": "pvAssignment",
+      "ContentRoot": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\pvAssignment\\pvAssignment\\wwwroot\\",
+      "BasePath": "_content/pvAssignment",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\pvAssignment\\pvAssignment\\wwwroot\\StyleSheet .css",
+      "SourceId": "pvAssignment",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\pvAssignment\\pvAssignment\\wwwroot\\",
+      "BasePath": "_content/pvAssignment",
+      "RelativePath": "StyleSheet #[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "uohrhn71rw",
+      "Integrity": "slARkOiLjKmT0CaGJpv+trfKPuwUIh+N46oW1XA0ri0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\StyleSheet .css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "StyleSheet .css",
+      "AssetFile": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\pvAssignment\\pvAssignment\\wwwroot\\StyleSheet .css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4332"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"slARkOiLjKmT0CaGJpv+trfKPuwUIh+N46oW1XA0ri0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Jul 2025 10:20:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-slARkOiLjKmT0CaGJpv+trfKPuwUIh+N46oW1XA0ri0="
+        }
+      ]
+    },
+    {
+      "Route": "StyleSheet .uohrhn71rw.css",
+      "AssetFile": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\pvAssignment\\pvAssignment\\wwwroot\\StyleSheet .css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4332"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"slARkOiLjKmT0CaGJpv+trfKPuwUIh+N46oW1XA0ri0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Jul 2025 10:20:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "uohrhn71rw"
+        },
+        {
+          "Name": "label",
+          "Value": "StyleSheet .css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-slARkOiLjKmT0CaGJpv+trfKPuwUIh+N46oW1XA0ri0="
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/PartialViewsExample/StyleSheet.2ivfl9hw2s.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\StyleSheet.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"2ivfl9hw2s"},{"Name":"integrity","Value":"sha256-OlbfzLYlfc4V3EIaHb3TMFMGJWzpSfWEuFl8ICANvTA="},{"Name":"label","Value":"_content/PartialViewsExample/StyleSheet.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"5344"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022OlbfzLYlfc4V3EIaHb3TMFMGJWzpSfWEuFl8ICANvTA=\u0022"},{"Name":"Last-Modified","Value":"Fri, 11 Jul 2025 03:47:12 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/PartialViewsExample/StyleSheet.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\StyleSheet.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-OlbfzLYlfc4V3EIaHb3TMFMGJWzpSfWEuFl8ICANvTA="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"5344"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022OlbfzLYlfc4V3EIaHb3TMFMGJWzpSfWEuFl8ICANvTA=\u0022"},{"Name":"Last-Modified","Value":"Fri, 11 Jul 2025 03:47:12 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

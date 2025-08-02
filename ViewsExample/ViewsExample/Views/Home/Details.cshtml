@@ -1,0 +1,34 @@
+﻿@model Person
+
+<!DOCTYPE <html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+   <title>Person details</title>
+   <meta charset="utf-8" />
+   <link rel="stylesheet" href="~/StyleSheet.css" />
+
+
+   </head>
+    <body>
+    <h1>Person Details</h1>
+    <div class="box">
+    <div class="page-content">
+
+    <h3>@Model.Name</h3>
+    
+        <table class="table w-50">
+            <tbody>
+                <tr>
+                    <td>Date of Birth</td>
+                    <td>@Model.DateOfBirth?.ToString("MM/dd/yyyy")</td>
+                  </tr>
+                <tr>
+                    <td>Gender</td>
+                    <td>@Model.PersonGender</td>
+
+                </tr>
+            </tbody>
+    </div>
+        </table>
+    </div>
+    </body>
+</html>

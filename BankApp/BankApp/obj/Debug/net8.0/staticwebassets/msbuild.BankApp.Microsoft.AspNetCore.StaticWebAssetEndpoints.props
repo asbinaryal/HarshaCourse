@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/BankApp/Application.l8otxds4rp.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Application.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"l8otxds4rp"},{"Name":"integrity","Value":"sha256-9fTaABWuOWJK2zqzK3Bky/K6S11VJIvN4NmHzTacgeE="},{"Name":"label","Value":"_content/BankApp/Application.pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"5404701"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u00229fTaABWuOWJK2zqzK3Bky/K6S11VJIvN4NmHzTacgeE=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Jun 2025 03:48:51 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BankApp/Application.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Application.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-9fTaABWuOWJK2zqzK3Bky/K6S11VJIvN4NmHzTacgeE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"5404701"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u00229fTaABWuOWJK2zqzK3Bky/K6S11VJIvN4NmHzTacgeE=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Jun 2025 03:48:51 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

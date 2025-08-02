@@ -1,0 +1,37 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\Routing\\StaticFilesExample\\StaticFilesExample\\wwwroot\\Liscence Syllabus.pdf",
+      "PackagePath": "staticwebassets\\Liscence Syllabus.pdf"
+    },
+    {
+      "Id": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\Routing\\StaticFilesExample\\StaticFilesExample\\wwwroot\\italian tax id.txt",
+      "PackagePath": "staticwebassets\\italian tax id.txt"
+    },
+    {
+      "Id": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\Routing\\StaticFilesExample\\StaticFilesExample\\wwwroot\\rec.JPG",
+      "PackagePath": "staticwebassets\\rec.JPG"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.StaticFilesExample.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.StaticFilesExample.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.StaticFilesExample.props",
+      "PackagePath": "build\\StaticFilesExample.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.StaticFilesExample.props",
+      "PackagePath": "buildMultiTargeting\\StaticFilesExample.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.StaticFilesExample.props",
+      "PackagePath": "buildTransitive\\StaticFilesExample.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

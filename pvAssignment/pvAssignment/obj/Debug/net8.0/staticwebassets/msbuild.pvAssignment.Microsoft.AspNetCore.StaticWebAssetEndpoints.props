@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/pvAssignment/StyleSheet .css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\StyleSheet .css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-slARkOiLjKmT0CaGJpv\u002BtrfKPuwUIh\u002BN46oW1XA0ri0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"4332"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022slARkOiLjKmT0CaGJpv\u002BtrfKPuwUIh\u002BN46oW1XA0ri0=\u0022"},{"Name":"Last-Modified","Value":"Sat, 12 Jul 2025 10:20:16 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/pvAssignment/StyleSheet .uohrhn71rw.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\StyleSheet .css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"uohrhn71rw"},{"Name":"integrity","Value":"sha256-slARkOiLjKmT0CaGJpv\u002BtrfKPuwUIh\u002BN46oW1XA0ri0="},{"Name":"label","Value":"_content/pvAssignment/StyleSheet .css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"4332"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022slARkOiLjKmT0CaGJpv\u002BtrfKPuwUIh\u002BN46oW1XA0ri0=\u0022"},{"Name":"Last-Modified","Value":"Sat, 12 Jul 2025 10:20:16 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

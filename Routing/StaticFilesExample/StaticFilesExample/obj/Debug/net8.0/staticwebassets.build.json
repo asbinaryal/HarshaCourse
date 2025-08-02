@@ -1,0 +1,331 @@
+{
+  "Version": 1,
+  "Hash": "vUB3dhnaH9n22xk7Pglt3ui6ZxX9pW5y6PwzMiLhF6k=",
+  "Source": "StaticFilesExample",
+  "BasePath": "_content/StaticFilesExample",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "StaticFilesExample\\wwwroot",
+      "Source": "StaticFilesExample",
+      "ContentRoot": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\Routing\\StaticFilesExample\\StaticFilesExample\\wwwroot\\",
+      "BasePath": "_content/StaticFilesExample",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\Routing\\StaticFilesExample\\StaticFilesExample\\wwwroot\\italian tax id.txt",
+      "SourceId": "StaticFilesExample",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\Routing\\StaticFilesExample\\StaticFilesExample\\wwwroot\\",
+      "BasePath": "_content/StaticFilesExample",
+      "RelativePath": "italian tax id#[.{fingerprint}]?.txt",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0hx021ljwi",
+      "Integrity": "jGBOZog3BR7r5JGTIWg9y7XiHbDvSiiLa4yN7eD0kdI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\italian tax id.txt"
+    },
+    {
+      "Identity": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\Routing\\StaticFilesExample\\StaticFilesExample\\wwwroot\\Liscence Syllabus.pdf",
+      "SourceId": "StaticFilesExample",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\Routing\\StaticFilesExample\\StaticFilesExample\\wwwroot\\",
+      "BasePath": "_content/StaticFilesExample",
+      "RelativePath": "Liscence Syllabus#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "xlvjrk0ogm",
+      "Integrity": "Ow7bBDhoRZi5Aclj8j/v3faVow0ODC21U39+hL8U/HY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Liscence Syllabus.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\Routing\\StaticFilesExample\\StaticFilesExample\\wwwroot\\rec.JPG",
+      "SourceId": "StaticFilesExample",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\Routing\\StaticFilesExample\\StaticFilesExample\\wwwroot\\",
+      "BasePath": "_content/StaticFilesExample",
+      "RelativePath": "rec#[.{fingerprint}]?.JPG",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7rfkmbgri4",
+      "Integrity": "PdEkcYw/thqdG5+AmTd66Alq0ciIpF98npGowxbnSAs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\rec.JPG"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "italian tax id.0hx021ljwi.txt",
+      "AssetFile": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\Routing\\StaticFilesExample\\StaticFilesExample\\wwwroot\\italian tax id.txt",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "80"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jGBOZog3BR7r5JGTIWg9y7XiHbDvSiiLa4yN7eD0kdI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 01 Apr 2025 16:56:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0hx021ljwi"
+        },
+        {
+          "Name": "label",
+          "Value": "italian tax id.txt"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jGBOZog3BR7r5JGTIWg9y7XiHbDvSiiLa4yN7eD0kdI="
+        }
+      ]
+    },
+    {
+      "Route": "italian tax id.txt",
+      "AssetFile": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\Routing\\StaticFilesExample\\StaticFilesExample\\wwwroot\\italian tax id.txt",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "80"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jGBOZog3BR7r5JGTIWg9y7XiHbDvSiiLa4yN7eD0kdI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 01 Apr 2025 16:56:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jGBOZog3BR7r5JGTIWg9y7XiHbDvSiiLa4yN7eD0kdI="
+        }
+      ]
+    },
+    {
+      "Route": "Liscence Syllabus.pdf",
+      "AssetFile": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\Routing\\StaticFilesExample\\StaticFilesExample\\wwwroot\\Liscence Syllabus.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "165574"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ow7bBDhoRZi5Aclj8j/v3faVow0ODC21U39+hL8U/HY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Jun 2024 14:11:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ow7bBDhoRZi5Aclj8j/v3faVow0ODC21U39+hL8U/HY="
+        }
+      ]
+    },
+    {
+      "Route": "Liscence Syllabus.xlvjrk0ogm.pdf",
+      "AssetFile": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\Routing\\StaticFilesExample\\StaticFilesExample\\wwwroot\\Liscence Syllabus.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "165574"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ow7bBDhoRZi5Aclj8j/v3faVow0ODC21U39+hL8U/HY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Jun 2024 14:11:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xlvjrk0ogm"
+        },
+        {
+          "Name": "label",
+          "Value": "Liscence Syllabus.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ow7bBDhoRZi5Aclj8j/v3faVow0ODC21U39+hL8U/HY="
+        }
+      ]
+    },
+    {
+      "Route": "rec.7rfkmbgri4.JPG",
+      "AssetFile": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\Routing\\StaticFilesExample\\StaticFilesExample\\wwwroot\\rec.JPG",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "32134"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PdEkcYw/thqdG5+AmTd66Alq0ciIpF98npGowxbnSAs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 09 Jun 2025 08:58:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7rfkmbgri4"
+        },
+        {
+          "Name": "label",
+          "Value": "rec.JPG"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-PdEkcYw/thqdG5+AmTd66Alq0ciIpF98npGowxbnSAs="
+        }
+      ]
+    },
+    {
+      "Route": "rec.JPG",
+      "AssetFile": "C:\\Users\\LENOVO\\Desktop\\aspdotnet\\udemyMain\\Routing\\StaticFilesExample\\StaticFilesExample\\wwwroot\\rec.JPG",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "32134"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PdEkcYw/thqdG5+AmTd66Alq0ciIpF98npGowxbnSAs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 09 Jun 2025 08:58:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-PdEkcYw/thqdG5+AmTd66Alq0ciIpF98npGowxbnSAs="
+        }
+      ]
+    }
+  ]
+}

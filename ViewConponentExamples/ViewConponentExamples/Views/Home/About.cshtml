@@ -1,0 +1,26 @@
+﻿@{
+    ViewBag.Title = "About Us";
+}
+<h1>About</h1>
+<p>
+    This is the about page of our application. Here you can find information about our mission, vision, 
+    and team.
+</p>
+
+@{
+    PersonGridModel personGridModel = new PersonGridModel()
+            {
+                Gridtitle = "Employees",
+                Persons = new List<Person>()
+                {
+            new Person { PersonName = "Alice Doe", JobTitle = "Software Engineer" },
+            new Person { PersonName = "Bob Smith", JobTitle = "Project Manager" },
+            new Person { PersonName = "Charlie Johnson", JobTitle = "UX Designer" }
+                }
+            };
+}
+@await Component.InvokeAsync("Grid", new
+{
+grids=personGridModel
+})
+@* <vc:grid grids="personGridModel"> </vc:grid> *@

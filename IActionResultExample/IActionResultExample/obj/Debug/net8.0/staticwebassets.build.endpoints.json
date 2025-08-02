@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "book.pdf",
+      "AssetFile": "book.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "217405"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4a0fn6qm1dOetU1RDJDjLQMzmV6gNuN16X3Zx0B1AqM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 13 Jun 2025 06:40:09 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4a0fn6qm1dOetU1RDJDjLQMzmV6gNuN16X3Zx0B1AqM="
+        }
+      ]
+    },
+    {
+      "Route": "book.v0sldd9rh8.pdf",
+      "AssetFile": "book.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "217405"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4a0fn6qm1dOetU1RDJDjLQMzmV6gNuN16X3Zx0B1AqM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 13 Jun 2025 06:40:09 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "v0sldd9rh8"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4a0fn6qm1dOetU1RDJDjLQMzmV6gNuN16X3Zx0B1AqM="
+        },
+        {
+          "Name": "label",
+          "Value": "book.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+﻿@model IEnumerable<string>
+@* @inject ICitiesService CitiesServiceinView *@ @* directly injecting services in view *@
+
+
+@{
+
+    ViewBag.Title = "Home Page"; 
+}
+<fh1>Cities</fh1>
+<ul class="list">
+@foreach (var city in Model)
+{
+    <li>@city</li>
+}
+</ul>

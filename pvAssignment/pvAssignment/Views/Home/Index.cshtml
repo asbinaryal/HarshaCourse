@@ -1,0 +1,53 @@
+﻿@model List<CityWeather>
+
+
+<!DOCTYPE
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <link rel="stylesheet" href="~/StyleSheet .css" />
+    <title>Weather</title>
+
+</head>
+<body>
+    <div style=" margin: 0;
+    padding: 0;
+    height: 80vh;
+    display: flex;
+    justify-content: center; /* horizontal centering */
+    align-items: center;">
+        <div style="display: flex;
+            flex-wrap: wrap;
+            gap: 1rem; justify-content:center;align-items: center;">
+            @foreach (CityWeather item in Model)
+            {
+                string bgColor = "";
+                if (item.TemperatureFahrenheit < 44)
+                {
+                    bgColor = "#faca70";
+                }
+                else if (item.TemperatureFahrenheit <= 74)
+                {
+                    bgColor = "yellow";
+                }
+                else
+                {
+                    bgColor = "red";
+                }
+                <div class="box w-25" style="background-color:@bgColor;
+                          position: relative;
+    padding: 1rem;
+    width: 25%;">
+                    <div style="display: flex; flex-direction: column;">
+                        <span> @item.CityName</span>
+                        <span>@item.DateAndTime </span>
+                        <span style="position: absolute; top: 8px; right: 10px; font-weight: bold;">@item.TemperatureFahrenheit °F</span>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+
+</body>
+</html>
+
+

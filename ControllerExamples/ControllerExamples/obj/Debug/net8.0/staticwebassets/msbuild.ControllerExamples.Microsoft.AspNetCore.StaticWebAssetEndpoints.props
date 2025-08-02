@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/ControllerExamples/Liscence Syllabus.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Liscence Syllabus.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Ow7bBDhoRZi5Aclj8j/v3faVow0ODC21U39\u002BhL8U/HY="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"165574"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022Ow7bBDhoRZi5Aclj8j/v3faVow0ODC21U39\u002BhL8U/HY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 18 Jun 2024 14:11:44 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ControllerExamples/Liscence Syllabus.xlvjrk0ogm.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Liscence Syllabus.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"xlvjrk0ogm"},{"Name":"integrity","Value":"sha256-Ow7bBDhoRZi5Aclj8j/v3faVow0ODC21U39\u002BhL8U/HY="},{"Name":"label","Value":"_content/ControllerExamples/Liscence Syllabus.pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"165574"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u0022Ow7bBDhoRZi5Aclj8j/v3faVow0ODC21U39\u002BhL8U/HY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 18 Jun 2024 14:11:44 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

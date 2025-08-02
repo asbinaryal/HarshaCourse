@@ -1,0 +1,252 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "Liscence Syllabus.pdf",
+      "AssetFile": "Liscence Syllabus.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "165574"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ow7bBDhoRZi5Aclj8j/v3faVow0ODC21U39+hL8U/HY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Jun 2024 14:11:44 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ow7bBDhoRZi5Aclj8j/v3faVow0ODC21U39+hL8U/HY="
+        }
+      ]
+    },
+    {
+      "Route": "Liscence Syllabus.xlvjrk0ogm.pdf",
+      "AssetFile": "Liscence Syllabus.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "165574"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ow7bBDhoRZi5Aclj8j/v3faVow0ODC21U39+hL8U/HY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Jun 2024 14:11:44 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xlvjrk0ogm"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ow7bBDhoRZi5Aclj8j/v3faVow0ODC21U39+hL8U/HY="
+        },
+        {
+          "Name": "label",
+          "Value": "Liscence Syllabus.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "italian tax id.0hx021ljwi.txt",
+      "AssetFile": "italian tax id.txt",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "80"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jGBOZog3BR7r5JGTIWg9y7XiHbDvSiiLa4yN7eD0kdI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 01 Apr 2025 16:56:36 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0hx021ljwi"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jGBOZog3BR7r5JGTIWg9y7XiHbDvSiiLa4yN7eD0kdI="
+        },
+        {
+          "Name": "label",
+          "Value": "italian tax id.txt"
+        }
+      ]
+    },
+    {
+      "Route": "italian tax id.txt",
+      "AssetFile": "italian tax id.txt",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "80"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jGBOZog3BR7r5JGTIWg9y7XiHbDvSiiLa4yN7eD0kdI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 01 Apr 2025 16:56:36 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jGBOZog3BR7r5JGTIWg9y7XiHbDvSiiLa4yN7eD0kdI="
+        }
+      ]
+    },
+    {
+      "Route": "rec.7rfkmbgri4.JPG",
+      "AssetFile": "rec.JPG",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "32134"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PdEkcYw/thqdG5+AmTd66Alq0ciIpF98npGowxbnSAs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 09 Jun 2025 08:58:31 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7rfkmbgri4"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-PdEkcYw/thqdG5+AmTd66Alq0ciIpF98npGowxbnSAs="
+        },
+        {
+          "Name": "label",
+          "Value": "rec.JPG"
+        }
+      ]
+    },
+    {
+      "Route": "rec.JPG",
+      "AssetFile": "rec.JPG",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "32134"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PdEkcYw/thqdG5+AmTd66Alq0ciIpF98npGowxbnSAs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 09 Jun 2025 08:58:31 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-PdEkcYw/thqdG5+AmTd66Alq0ciIpF98npGowxbnSAs="
+        }
+      ]
+    }
+  ]
+}

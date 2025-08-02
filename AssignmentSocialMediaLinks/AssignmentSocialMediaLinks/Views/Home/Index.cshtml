@@ -1,0 +1,23 @@
+﻿@model AssignmentSocialMediaLinks.SocialMediaLinksOptions
+@{
+    ViewData["Title"] = "Social Media Links";
+}
+<h1>@ViewData["Title"]</h1>
+
+<div>
+    <environment include="Development">
+
+        <div>
+            <a href="@ViewBag.Facebook">Facebook</a>
+        </div>
+      
+            <a href="@ViewBag.Twitter">Twitter</a>
+            <a href="@ViewBag.Youtube">Youtube</a>
+    </environment>
+
+</div>
+<div>
+    <environment exclude="Development">
+        <a href="@ViewBag.Instagram">Instagram</a>
+    </environment>
+</div>

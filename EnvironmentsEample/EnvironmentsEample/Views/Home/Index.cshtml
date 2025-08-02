@@ -1,0 +1,15 @@
+﻿
+<!<html xmlns="http://www.w3.org/1999/xhtml">
+    <head><title></title>
+    <link href="~/StyleSheet.css" rel="stylesheet" />    
+    </head>
+    <body>
+        <h1>Home</h1>
+        <environment include="Development">
+        <button class="button button-green-back">Button for dev. environment</button>
+    </environment>
+    <environment exclude="Development">
+        <button class="button button-blue-back">Button except for dev. environment</button>
+    </environment>
+    </body>
+</html>

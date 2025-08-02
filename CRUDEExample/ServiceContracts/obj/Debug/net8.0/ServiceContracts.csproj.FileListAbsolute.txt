@@ -1,0 +1,16 @@
+C:\Users\LENOVO\Desktop\aspdotnet\udemyMain\CRUDEExample\ServiceContracts\obj\Debug\net8.0\ServiceContracts.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Desktop\aspdotnet\udemyMain\CRUDEExample\ServiceContracts\obj\Debug\net8.0\ServiceContracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Desktop\aspdotnet\udemyMain\CRUDEExample\ServiceContracts\obj\Debug\net8.0\ServiceContracts.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Desktop\aspdotnet\udemyMain\CRUDEExample\ServiceContracts\obj\Debug\net8.0\ServiceContracts.AssemblyInfo.cs
+C:\Users\LENOVO\Desktop\aspdotnet\udemyMain\CRUDEExample\ServiceContracts\obj\Debug\net8.0\ServiceContracts.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Desktop\aspdotnet\udemyMain\CRUDEExample\ServiceContracts\obj\Debug\net8.0\ServiceContracts.sourcelink.json
+C:\Users\LENOVO\Desktop\aspdotnet\udemyMain\CRUDEExample\ServiceContracts\bin\Debug\net8.0\ServiceContracts.deps.json
+C:\Users\LENOVO\Desktop\aspdotnet\udemyMain\CRUDEExample\ServiceContracts\bin\Debug\net8.0\ServiceContracts.dll
+C:\Users\LENOVO\Desktop\aspdotnet\udemyMain\CRUDEExample\ServiceContracts\bin\Debug\net8.0\ServiceContracts.pdb
+C:\Users\LENOVO\Desktop\aspdotnet\udemyMain\CRUDEExample\ServiceContracts\bin\Debug\net8.0\Entities.dll
+C:\Users\LENOVO\Desktop\aspdotnet\udemyMain\CRUDEExample\ServiceContracts\bin\Debug\net8.0\Entities.pdb
+C:\Users\LENOVO\Desktop\aspdotnet\udemyMain\CRUDEExample\ServiceContracts\obj\Debug\net8.0\ServiceC.04662A29.Up2Date
+C:\Users\LENOVO\Desktop\aspdotnet\udemyMain\CRUDEExample\ServiceContracts\obj\Debug\net8.0\ServiceContracts.dll
+C:\Users\LENOVO\Desktop\aspdotnet\udemyMain\CRUDEExample\ServiceContracts\obj\Debug\net8.0\refint\ServiceContracts.dll
+C:\Users\LENOVO\Desktop\aspdotnet\udemyMain\CRUDEExample\ServiceContracts\obj\Debug\net8.0\ServiceContracts.pdb
+C:\Users\LENOVO\Desktop\aspdotnet\udemyMain\CRUDEExample\ServiceContracts\obj\Debug\net8.0\ref\ServiceContracts.dll

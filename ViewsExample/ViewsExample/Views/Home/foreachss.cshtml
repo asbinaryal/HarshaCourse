@@ -1,0 +1,104 @@
+﻿@model List<Person>
+
+
+@{
+    double? getAge(DateTime? dateOfbirth)
+    {
+        if (dateOfbirth is not null)
+        {
+            return Math.Round((DateTime.Now - dateOfbirth.Value).TotalDays / 365);
+        }
+        else
+        {
+            return null;
+        }
+
+    }
+
+}
+
+<!DOCTYPE <html xmlns="http://www.w3.org/1999/xhtml">
+<html>
+<head>
+    <title>@ViewBag.appTitle</title>
+
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="~/StyleSheet.css" />
+</head>
+<body>
+    <div class="page-content">
+
+        <h1>Foreach Example</h1>
+        @{
+            //  List<Person>? people = (List<Person>?)ViewData["people"];
+        }
+        @foreach(Person person in Model @* ViewBag.people *@)
+        {
+            <div class="box">
+                <div>@person.Name</div>
+                <span>,</span>
+                <span>@person.PersonGender</span>
+                @if (person.DateOfBirth != null)
+                {
+                    <span>,</span>
+                    <span>@person.DateOfBirth?.ToString("dd/MM/yyyy")</span>
+
+                    <span>,</span>
+                    <span>@getAge(person.DateOfBirth) years old</span>
+                }
+                else
+                {
+                    <span>,</span>
+                    <span>Unknown Date of Birth</span>
+                }
+            </div>
+
+        }
+        @* for loop *@
+        <h2>For Loop Example</h2>
+        @for (int i = 1; i < Math.Min(3, Model.Count); i++)
+        {
+      
+            Person person = Model[i];
+        @: hello to   @* <text>Hello to</text>  OR <span>Hello to </span>   *@   
+        <div class="box">
+        <h3>@person.Name</h3>
+        <span>,</span>
+        <table class="table w-100">
+            <tbody>
+            <tr>
+            <td>Gender</td>
+                <td>@person.PersonGender</td>
+            </tr>
+            <tr>
+                <td>Birth Date</td>
+                <td>@person.DateOfBirth?.ToString("MM/dd/yyyy")</td>
+            </tr>
+                </tbody>
+
+        </table>
+
+        <a href="/details/@person.Name">Details</a>
+
+            </div>
+
+        <span>@person.PersonGender</span>
+        @if (person.DateOfBirth != null)
+        {
+            <span>,</span>
+            <span>@person.DateOfBirth?.ToString("dd/MM/yyyy")</span>
+        }
+        else
+        {
+            <span>,</span>
+            <span>Unknown Date of Birth</span>
+        }
+
+        <span>@getAge(person.DateOfBirth) years old</span>
+
+        }
+        <div><a href="/personwithproduct">Person with product</a></div>
+
+</div>
+</body>
+    </html>

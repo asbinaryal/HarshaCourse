@@ -1,0 +1,21 @@
+﻿@model CityWeather
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <link rel="stylesheet" href="~/StyleSheet.css" />
+    <title>Weather</title>
+    <body>
+        <div style="height:80vh;margin: 0;
+    padding: 0; align-content:center; flex-wrap: wrap;
+            gap: 1rem; justify-content:center;position:relative ">
+            <div class="box w-25" style="display:flex; flex-direction:column ">
+                <span>@Model.cityName </span>
+                <span>@Model.DateAndTime </span>
+                <span style=" top:1px; right: 10px; font-weight: bold;">@Model.TemperatureFahrenheit °F</span>
+            </div>
+
+        </div>
+    </body>
+</head>
+</html>

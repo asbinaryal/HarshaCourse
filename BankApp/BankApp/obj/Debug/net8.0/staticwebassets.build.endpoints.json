@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "Application.l8otxds4rp.pdf",
+      "AssetFile": "Application.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5404701"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9fTaABWuOWJK2zqzK3Bky/K6S11VJIvN4NmHzTacgeE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Jun 2025 03:48:51 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "l8otxds4rp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9fTaABWuOWJK2zqzK3Bky/K6S11VJIvN4NmHzTacgeE="
+        },
+        {
+          "Name": "label",
+          "Value": "Application.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "Application.pdf",
+      "AssetFile": "Application.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5404701"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9fTaABWuOWJK2zqzK3Bky/K6S11VJIvN4NmHzTacgeE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Jun 2025 03:48:51 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9fTaABWuOWJK2zqzK3Bky/K6S11VJIvN4NmHzTacgeE="
+        }
+      ]
+    }
+  ]
+}
